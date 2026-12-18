@@ -4,7 +4,7 @@
 # the piped-bgutil provider server image tag.
 fastapi==0.136.3
 uvicorn[standard]==0.49.0
-yt-dlp==2026.8.19
+yt-dlp==2026.12.12
 bgutil-ytdlp-pot-provider==2.0.2
 cachetools==7.1.4
 blake3==1.0.8
