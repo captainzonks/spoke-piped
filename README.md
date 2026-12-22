@@ -7,8 +7,8 @@ README.md - spoke-piped module documentation
 Description: Piped (privacy-friendly YouTube frontend) Spoke module
 Author: Matt Barham
 Created: 2026-04-25
-Modified: 2026-04-26
-Version: 1.2.0
+Modified: 2026-12-21
+Version: 1.2.1
 ==============================================================================
 Document Type: Reference
 Audience: Developer
@@ -133,7 +133,7 @@ make deploy MODULE=piped
 | `PIPED_BG_HELPER_IMAGE`   | `1337kavin/bg-helper-server:latest`      | bg-helper image                      |
 | `PIPED_RESOLVER_IMAGE`    | `spoke-piped-resolver:local`             | Resolver image (built from resolver/)|
 | `PIPED_BGUTIL_IMAGE`      | `brainicism/bgutil-ytdlp-pot-provider:1.3.1` | bgutil POT provider image        |
-| `PIPED_POSTGRES_IMAGE`    | `pgautoupgrade/pgautoupgrade:18-alpine`  | Module-local Postgres image          |
+| `PIPED_POSTGRES_IMAGE`    | `pgautoupgrade/pgautoupgrade:18.7-alpine3.24`  | Module-local Postgres image          |
 | `PIPED_FRONTEND_IP`       | `192.168.35.26`                          | Frontend static IP on troxy          |
 | `PIPED_BACKEND_IP`        | `192.168.35.27`                          | Backend static IP on troxy           |
 | `PIPED_PROXY_IP`          | `192.168.35.28`                          | ytproxy static IP on troxy           |
